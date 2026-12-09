@@ -2,7 +2,7 @@
 
 A MagicMirror² module displaying upcoming near-Earth asteroid encounters using NASA/JPL close-approach data. No API key or external npm dependencies required.
 
-![screenshot](MMM-AsteroidWatcher.png)
+![screenshot](MMM-AsteroidWatch.png)
 
 ## Installation
 
