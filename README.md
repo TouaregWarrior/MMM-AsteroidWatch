@@ -77,6 +77,15 @@ Extract the release ZIP into `~/MagicMirror/modules/` so that `MMM-AsteroidWatch
 | `showLargest` | `false` | Show largest estimated encounter summary |
 | `showDistanceBar` | `false` | Show distance bar scaled to configured maximum |
 
+## Support Development
+
+If you find this module useful and would like to support its continued development, please consider buying me a coffee.
+
+All my MagicMirror² modules are free to use. Any support is greatly appreciated and helps encourage the development of new modules and improvements to existing ones.
+
+[![Buy Me A Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://www.buymeacoffee.com/touaregwarrior)
+
+
 ## Data and interpretation
 
 [JPL Close Approach API](https://ssd-api.jpl.nasa.gov/doc/cad.html). Distance is nominal geocentric distance; 1 LD = 384,400 km. Speed is relative encounter velocity. Published diameters are used when available; otherwise a magnitude-based range assumes albedo 0.05–0.25 and is marked with ~. Approach times are approximate local times converted from TDB using a 69-second offset. Predictions may change. Colours indicate proximity only, not impact risk. No hazard classification is inferred. The distance bar is linear from zero to the configured maximum LD.
