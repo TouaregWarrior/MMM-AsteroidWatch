@@ -2,6 +2,8 @@
 
 A MagicMirror² module displaying upcoming near-Earth asteroid encounters using NASA/JPL close-approach data. No API key or external npm dependencies required.
 
+![screenshot](MMM-AsteroidWatcher.png)
+
 ## Installation
 
 Extract the release ZIP into `~/MagicMirror/modules/` so that `MMM-AsteroidWatch/MMM-AsteroidWatch.js` exists. Requires a MagicMirror installation running Node.js 18 or newer. Restart MagicMirror after editing `config/config.js`.
