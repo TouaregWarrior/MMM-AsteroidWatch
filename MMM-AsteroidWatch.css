@@ -1,0 +1,10 @@
+.MMM-AsteroidWatch .aw-wrap{min-width:260px;max-width:420px;text-align:left;font-variant-numeric:tabular-nums;}
+.MMM-AsteroidWatch .aw-row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:7px 0;border-bottom:1px solid #333;}
+.MMM-AsteroidWatch .aw-left{min-width:0;flex:1;overflow-wrap:anywhere;}
+.MMM-AsteroidWatch .aw-right{text-align:right;flex-shrink:0;}
+.MMM-AsteroidWatch .aw-distance{font-size:1.25em;color:#ddd;}
+.MMM-AsteroidWatch .aw-meta,.MMM-AsteroidWatch .aw-note{font-size:.75em;color:#999;line-height:1.35;}
+.MMM-AsteroidWatch .aw-note{margin:4px 0;}
+.MMM-AsteroidWatch .aw-close{color:#e5b84c;}.MMM-AsteroidWatch .aw-very-close{color:#ef6666;}
+.MMM-AsteroidWatch .aw-compact .aw-row{padding:3px 0;gap:8px;}.MMM-AsteroidWatch .aw-compact .aw-distance{font-size:1em;}
+.MMM-AsteroidWatch .aw-bar{position:relative;height:3px;background:#555;margin:5px 3px;}.MMM-AsteroidWatch .aw-marker{position:absolute;width:5px;height:7px;top:-2px;background:#ddd;transform:translateX(-50%);}
