@@ -1,1 +1,21 @@
-{"name":"mmm-asteroidwatch","version":"1.0.0","private":true,"license":"MIT","engines":{"node":">=18"},"scripts":{"test":"node --check MMM-AsteroidWatch.js && node --check node_helper.js && node test.js"}}
+{
+  "name": "mmm-asteroidwatch",
+  "version": "1.0.1",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --check MMM-AsteroidWatch.js && node --check node_helper.js && node test.js"
+  },
+  "description": "Upcoming near-Earth asteroid encounters for MagicMirror\u00b2 using NASA/JPL data.",
+  "keywords": [
+    "asteroid",
+    "astronomy",
+    "space",
+    "nasa",
+    "jpl",
+    "near-earth-objects"
+  ]
+}

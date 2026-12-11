@@ -6,17 +6,37 @@ A MagicMirror² module displaying upcoming near-Earth asteroid encounters using 
 
 ## Installation
 
-Extract the release ZIP into `~/MagicMirror/modules/` so that `MMM-AsteroidWatch/MMM-AsteroidWatch.js` exists. Requires a MagicMirror installation running Node.js 18 or newer. Restart MagicMirror after editing `config/config.js`.
+Requires MagicMirror² running Node.js 18 or newer. No API key or additional npm dependencies are required.
 
-## Minimal configuration
+### Install using Git
 
-```js
-{ module: "MMM-AsteroidWatch", position: "top_right", header: "Asteroid Watch" },
+```bash
+cd ~/MagicMirror/modules
+git clone https://github.com/TouaregWarrior/MMM-AsteroidWatch.git
 ```
 
-## Full configuration
+Alternatively, extract the release ZIP into `~/MagicMirror/modules/` so that `MMM-AsteroidWatch/MMM-AsteroidWatch.js` exists.
 
-```js
+## Configuration
+
+Open `~/MagicMirror/config/config.js` and add the following entry to the existing `modules` array. Do not replace the entire configuration file.
+
+### Config example (minimal)
+
+```javascript
+{
+    module: "MMM-AsteroidWatch",
+    position: "top_right",
+    header: "Asteroid Watch",
+    config: {}
+},
+```
+
+Restart MagicMirror to apply the configuration. For PM2 installations, use `pm2 restart MagicMirror` (adjust the process name if needed).
+
+### Full configuration
+
+```javascript
 {
     module: "MMM-AsteroidWatch",
     position: "top_right",
@@ -77,15 +97,6 @@ Extract the release ZIP into `~/MagicMirror/modules/` so that `MMM-AsteroidWatch
 | `showLargest` | `false` | Show largest estimated encounter summary |
 | `showDistanceBar` | `false` | Show distance bar scaled to configured maximum |
 
-## Support Development
-
-If you find this module useful and would like to support its continued development, please consider buying me a coffee.
-
-All my MagicMirror² modules are free to use. Any support is greatly appreciated and helps encourage the development of new modules and improvements to existing ones.
-
-[![Buy Me A Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://www.buymeacoffee.com/touaregwarrior)
-
-
 ## Data and interpretation
 
 [JPL Close Approach API](https://ssd-api.jpl.nasa.gov/doc/cad.html). Distance is nominal geocentric distance; 1 LD = 384,400 km. Speed is relative encounter velocity. Published diameters are used when available; otherwise a magnitude-based range assumes albedo 0.05–0.25 and is marked with ~. Approach times are approximate local times converted from TDB using a 69-second offset. Predictions may change. Colours indicate proximity only, not impact risk. No hazard classification is inferred. The distance bar is linear from zero to the configured maximum LD.
@@ -94,7 +105,14 @@ The helper caches successful responses in `.cache/`; cached results are labelled
 
 ## Updating
 
-Replace module files with the new release, preserving your MagicMirror configuration. Restart MagicMirror. For PM2 installations: `pm2 restart MagicMirror` (adjust process name if needed).
+For Git installations:
+
+```bash
+cd ~/MagicMirror/modules/MMM-AsteroidWatch
+git pull
+```
+
+For ZIP installations, replace module files with the new release, preserving your MagicMirror configuration. Restart MagicMirror. For PM2 installations: `pm2 restart MagicMirror` (adjust process name if needed).
 
 ## Developer commands
 
@@ -103,3 +121,7 @@ Replace module files with the new release, preserving your MagicMirror configura
 ## Licence and changes
 
 [MIT](LICENSE) · [Changelog](CHANGELOG.md)
+
+## Contributing
+
+Bug reports and pull requests are welcome. Please follow our [Code of Conduct](CODE_OF_CONDUCT.md).
